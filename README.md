@@ -11,19 +11,19 @@
 </p>
 
 <p align="center">
-  <a href="https://pdfly-five.vercel.app"><img src="https://img.shields.io/badge/Vercel%20App-pdfly--five.vercel.app-black?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel App" /></a>
-  <a href="https://ssmanikandaprabu.github.io/pdfly/"><img src="https://img.shields.io/badge/GitHub%20Pages-Live%20Site-238636?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Pages" /></a>
-  <a href="#-privacy--security-architecture"><img src="https://img.shields.io/badge/Privacy-100%25%20Client--Side-10b981?style=for-the-badge&logo=shield" alt="100% Client-Side" /></a>
-  <a href="#-features"><img src="https://img.shields.io/badge/Files%20Uploaded-0%20Bytes-6366f1?style=for-the-badge&logo=icloud" alt="0 Bytes Uploaded" /></a>
-  <a href="#-automated-acceptance-testing"><img src="https://img.shields.io/badge/Engine%20Tests-13%2F13%20Passed-06b6d4?style=for-the-badge&logo=checkmarx" alt="Tests Passed" /></a>
-  <a href="#-license"><img src="https://img.shields.io/badge/License-MIT-f59e0b?style=for-the-badge" alt="MIT License" /></a>
+  <a href="https://pdfly-five.vercel.app"></a>
+  <a href="https://ssmanikandaprabu.github.io/pdfly/"></a>
+  <a href="#-privacy--security-architecture"></a>
+  <a href="#-features"></a>
+  <a href="#-automated-acceptance-testing"></a>
+  <a href="#-license"></a>
 </p>
 
 ---
 
 ## ✨ Overview
 
-**PDFly** is an offline-capable, privacy-first PDF utility designed with the visual precision of **Linear**, the typography of **Stripe**, and the sleek dark-mode surfaces of **Vercel**. 
+**PDFly** is an offline-capable, privacy-first PDF utility designed with the visual precision of **Linear**, the typography of **Stripe**, and the sleek dark-mode surfaces of **Vercel**.
 
 Unlike conventional PDF web converters that upload your confidential tax returns, identity cards, medical records, and legal contracts to remote cloud servers, **PDFly performs 100% of all document processing in-memory within your browser sandbox**.
 
